@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 export default function TodoApp() {
-  // Load todos from localStorage if available, otherwise start empty
+
   const [todos, setTodos] = useState(() => {
     const savedTodos = localStorage.getItem('todos');
     return savedTodos ? JSON.parse(savedTodos) : [];
@@ -10,7 +10,7 @@ export default function TodoApp() {
   const [inputValue, setInputValue] = useState('');
   const [showCompleted, setShowCompleted] = useState(false);
 
-  // Save todos to localStorage whenever they change
+
   useEffect(() => {
     localStorage.setItem('todos', JSON.stringify(todos));
   }, [todos]);
