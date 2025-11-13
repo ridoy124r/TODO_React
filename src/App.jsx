@@ -1,10 +1,10 @@
 
-import { LogIn } from 'lucide-react';
-import LoginForm from './components/LoginPage';
+
+import TodoApp from './components/TodoApp';
 
 function App() {
   return (
 
-   <LoginForm/>
+   <TodoApp/>
   )}
 export default App;
